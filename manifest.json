@@ -1,0 +1,10 @@
+{
+  "id": "incline",
+  "name": "inCLIne",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Use local AI coding CLIs (agy, claude, codex) inside Obsidian with live editable Track Changes, vault organization plans, custom commands, and sidebar chat.",
+  "author": "Clemens Prescher",
+  "authorUrl": "https://github.com/CPrescher",
+  "isDesktopOnly": true
+}

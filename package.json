@@ -1,0 +1,41 @@
+{
+  "name": "incline",
+  "version": "0.1.0",
+  "description": "inCLIne — Connect Obsidian to local coding agent CLIs (agy, claude, codex) with live editable Track Changes, vault organization plans, and sidebar chat.",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CPrescher/inCLIne.git"
+  },
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "incline",
+    "ai",
+    "cli",
+    "agy",
+    "claude",
+    "codex"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "diff": "^7.0.0"
+  },
+  "devDependencies": {
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.36.5",
+    "@types/diff": "^7.0.0",
+    "@types/node": "^22.13.10",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.8.7",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}
